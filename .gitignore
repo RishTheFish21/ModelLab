@@ -1,0 +1,10 @@
+.DS_Store
+__pycache__/
+*.py[cod]
+.env
+*.gguf
+*.safetensors
+*.zip
+*.app/
+*.part
+*.log

@@ -1,0 +1,10 @@
+{
+  "name": "Qwen4-35B-A3B C6",
+  "repo": "RishTheFish21/qwen35-mac",
+  "weights": "RishTheFish/Qwen4-35B-A3B-C6-Mac",
+  "format": "C6 · MLX and Metal",
+  "storage": "29.77 GiB",
+  "summary": "A Mac runtime that streams weights from SSD. Mixed precision and a cache for recently used experts help a larger set of weights fit in limited unified memory.",
+  "memory": "For the small chat workspace, allow 7.375 GiB available at startup. The rest of the weights can stay on disk.",
+  "result": "On the same external SSD, a 128-token reply took 69 seconds with C6 and 778 seconds with the original BF16 weights. A separate short test with internal SSD staging and expert caching reached 13.38 tokens/s."
+}

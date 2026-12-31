@@ -1,0 +1,10 @@
+{
+  "name": "Muse Glimmer 1.5 30B Mixed",
+  "repo": "RishTheFish21/muse-mac",
+  "weights": "RishTheFish/Muse-Glimmer-1.5-30B-Mixed-GGUF",
+  "format": "GGUF · llama.cpp",
+  "storage": "10.74 GB",
+  "summary": "A single text GGUF assembled from three quantizations. Use it directly in a Muse-compatible runtime or try the Mac app. Meta’s optional DFlash-2 draft adds 1.88 GB.",
+  "memory": "For the solo launcher, allow 10.50 GiB available at startup. With DFlash-2 the server peaked at 12.43 GiB on our Mac.",
+  "result": "With the draft, median decode was 6.72 tokens/s across 24 chat tasks. In a separate 320-question CommonsenseQA check, Mixed scored 77.50% and Meta BF16 scored 79.38%."
+}
