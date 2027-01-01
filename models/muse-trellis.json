@@ -1,0 +1,10 @@
+{
+  "name": "Muse Glimmer 1.5 30B Trellis Metal",
+  "repo": "RishTheFish21/muse-trellis-metal",
+  "weights": "RishTheFish/Muse-Glimmer-1.5-30B-Trellis-Metal",
+  "format": "Packed tensors · Metal",
+  "storage": "6.60 GB",
+  "summary": "A text-only Terminal runner for Apple M5. Check your Mac before downloading the weights. Trellis combines 70 newly fitted feed-forward projections with 86 retained from Ora.",
+  "memory": "Allow 8 GiB available at startup. The standalone process peaked at 7.02 GiB with 1,024 context slots.",
+  "result": "Trellis decoded at 2.72 tokens/s against 2.37 for Ora 1.9 bpw in the same Metal runtime on four short prompts. That is 15.1% faster with 342 MiB more peak process memory. They scored within one answer on 320 CommonsenseQA questions. Trellis had 1.55% higher WikiText perplexity."
+}
